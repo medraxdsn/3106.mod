@@ -1,0 +1,11 @@
+name: Etapa 1 Mapear
+
+on: [workflow_dispatch]
+
+jobs:
+  mapear:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listar arquivos
+        run: find . -maxdepth 3 -not -path '*/.*'
